@@ -14,8 +14,8 @@
 <h3>Background</h3>
 <p>Before moving into development, I worked as an IT Manager handling networks, infrastructure and vendor coordination. I also have hands-on experience in machine learning and data analytics with Pandas, NumPy and Scikit-learn.</p>
 
-<h3>Tech Stack</h3>
-<p>Python • JavaScript • SQL • Frappe • ERPNext • Bench CLI • Linux • Git • Pandas • NumPy • Scikit-learn</p>
+<h3>🌐 My Website</h3>
+<p>You can find my projects, write-ups and contact details at <a href="https://YOUR-WEBSITE.com" target="_blank">YOUR-WEBSITE.com</a></p>
 
 <p>Always open to learning and to new opportunities in ERP and Python development.</p>
 
@@ -28,17 +28,17 @@
 
 - 👯 I’m looking to collaborate on [Upwork](https://www.upwork.com/freelancers/~0128f68001daf07f8c?mp_source=share)
 
-- 👨‍💻 All of my projects are available at [https://www.credly.com/users/bilal-ali1999](https://www.credly.com/users/bilal-ali1999)
+- 🎓 My certifications are available at [https://www.credly.com/users/bilal-ali1999](https://www.credly.com/users/bilal-ali1999)
 
-- 💬 Ask me about **Python, LLM, GEN-AI**
+- 💬 Ask me about **Python, ERPNext, Frappe**
 
 - 📫 How to reach me **bilal.ali1999@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://dev.to/https://dev.to/bilalali99" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="https://dev.to/bilalali99" height="30" width="40" /></a>
-<a href="https://twitter.com/https://x.com/syedmuhammadb16" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="https://x.com/syedmuhammadb16" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/syed-muhammad-bilal-ali-520b77194/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/syed-muhammad-bilal-ali-520b77194/" height="30" width="40" /></a>
+<a href="https://dev.to/bilalali99" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="https://dev.to/bilalali99" height="30" width="40" /></a>
+<a href="https://x.com/syedmuhammadb16" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="https://x.com/syedmuhammadb16" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/syed-muhammad-bilal-ali-520b77194/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/syed-muhammad-bilal-ali-520b77194/" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
@@ -50,11 +50,9 @@
   <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a>
   <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>
   <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a>
-  <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mariadb/mariadb-original.svg" alt="mariadb" width="40" height="40"/> </a>
   <a href="https://redis.io/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="redis" width="40" height="40"/> </a>
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
   <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a>
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a>
   <a href="https://numpy.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/> </a>
   <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a>
   <a href="https://matplotlib.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" alt="matplotlib" width="40" height="40"/> </a>
@@ -66,10 +64,12 @@
 <p align="left">
   <img src="https://img.shields.io/badge/Frappe-Framework-0089FF?style=flat-square" alt="Frappe"/>
   <img src="https://img.shields.io/badge/ERPNext-5E64FF?style=flat-square" alt="ERPNext"/>
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"/>
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="mariadb"/>
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=bilal-ali99&show_icons=true&locale=en&layout=compact" alt="bilal-ali99" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=bilal-ali99&show_icons=true&locale=en" alt="bilal-ali99" /></p>
-
-
+<h3 align="left">GitHub Stats:</h3>
+<p align="left">
+  <img src="https://raw.githubusercontent.com/bilal-ali99/bilal-ali99/main/profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" width="49%"/>
+  <img src="https://raw.githubusercontent.com/bilal-ali99/bilal-ali99/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most used languages" width="49%"/>
+</p>
